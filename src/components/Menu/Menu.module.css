@@ -1,0 +1,64 @@
+.Menu{
+    width: 80%;
+
+}
+
+.header {
+    height: 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+.inactiveHeader {
+
+    background-color: rgb(236, 236, 236);
+    border-radius: 1rem;
+    color: #000;
+    transition: all 0.3s ;
+}
+
+
+
+.activeHeader {   
+    background-color: rgb(69, 172, 246);
+    border-radius: 1rem 1rem 0 0;
+    color: #fff;
+    transition: all 0.3s ;
+}
+
+.arrowDown{    
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.arrowUp{   
+    transform: rotate(180deg);
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.menuContent{
+    /* height:20rem; */
+    padding: 2rem 0;
+    border:1px solid rgb(183, 183, 183);
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    box-shadow: 2px 2px 5px 0 rgba(0, 0, 0, 0.145) ;
+    transition:transform 0.3s ease-in ,opacity 0.3s ease-in;
+    transform-origin: top;
+}
+
+.hideMenu{
+    opacity: 0;
+    visibility: 0;
+    transform: scaleY(0);
+}
+
+.showMenu{
+    transform: scaleY(1);
+    opacity:1;
+    visibility: 1;
+}
